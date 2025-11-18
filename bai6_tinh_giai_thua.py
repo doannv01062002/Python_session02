@@ -1,0 +1,8 @@
+n = int(input("Nhap mot so nguyen duong n: "))
+
+giai_thua = 1
+for i in range(1, n + 1):
+    giai_thua *= i
+
+print(f"{n}! = {giai_thua}")
+
